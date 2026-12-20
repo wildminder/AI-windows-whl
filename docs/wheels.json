@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-09-07T16:14:04.387710+00:00",
+  "last_updated_utc": "2026-12-20T17:35:49.512478+00:00",
   "packages": [
     {
       "id": "blocksparseattn",
@@ -5167,6 +5167,30 @@
             "13.2"
           ],
           "url": "https://huggingface.co/Wildminder/AI-windows-whl/resolve/main/torchaudio/torchaudio-2.11.0a0+d20260331.cu132torch2.14.0cxx11abi1-cp314-cp314-win_amd64.whl"
+        },
+        {
+          "package_version": "2.11.0a0",
+          "torch_version": [
+            "2.15.0",
+            "2.15.0"
+          ],
+          "cuda_version": [
+            "13.2",
+            "13.2"
+          ],
+          "url": "https://huggingface.co/Wildminder/AI-windows-whl/resolve/main/torchaudio/torchaudio-2.11.0a0+d20261119.cu132torch2.15.0cxx11abi1-py3-none-win_amd64.whl"
+        },
+        {
+          "package_version": "2.11.0a0",
+          "torch_version": [
+            "2.16.0",
+            "2.16.0"
+          ],
+          "cuda_version": [
+            "13.4",
+            "13.4"
+          ],
+          "url": "https://huggingface.co/Wildminder/AI-windows-whl/resolve/main/torchaudio/torchaudio-2.11.0a0+d20261211.cu134torch2.16.0cxx11abi1-py3-none-win_amd64.whl"
         },
         {
           "package_version": "2.8.0a0",
